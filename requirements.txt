@@ -1,0 +1,15 @@
+streamlit
+crewai
+langchain
+langchain-community
+faiss-cpu
+pandas
+python-dotenv 
+ollama
+crewai
+langchain
+langchain-community
+streamlit
+pandas
+faiss-cpu
+ollama
